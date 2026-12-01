@@ -14,7 +14,7 @@ const PREC = {
   additiveOperators = ['+', '-', '|', '^'],
   comparativeOperators = ['==', '!=', '<', '<=', '>', '>=', 'in'],
   newline = '\n',
-  terminator = choice(newline, ';', '\0'),
+  terminator = choice(newline, ';', eof()),
   hexDigit = /[0-9a-fA-F]/,
   octalDigit = /[0-7]/,
   decimalDigit = /[0-9]/,
